@@ -1,1 +1,50 @@
+# 5 Useful Linux File System Commands
 
+These are five commands I've learnt while practising
+Linux in Ubuntu through WSL as part of my DevOps course.
+
+## Commands I've Used
+
+### 1. pwd
+Shows me which directory I'm currently working in.
+
+Example: pwd
+
+### 2. ls -lah
+Lists files and directories, including hidden files,
+and shows permissions and file sizes.
+
+Example: ls -lah
+
+### 3. cd
+Used to move between directories.
+
+Example: cd /var/log
+
+### 4. mkdir -p
+Creates directories, including parent directories
+if they don't already exist.
+
+Example: mkdir -p projects/demo
+
+### 5. cp
+Copies files into another directory without
+removing the original.
+
+Example: cp test.txt projects/demo/
+
+## What I've Learnt
+
+These commands helped me understand how to navigate
+Linux and manage files without using a graphical interface.
+
+I've also learnt that Linux commands can be combined
+with different options to change how they work.
+
+## Challenges
+
+One thing I had to be careful with was the rm command.
+I learnt that rm removes individual files, while rm -r
+removes a directory and everything inside it.
+
+This taught me to double-check what I'm deleting.
