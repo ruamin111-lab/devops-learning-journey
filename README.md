@@ -19,13 +19,9 @@ This repository documents my journey into DevOps and Cloud Engineering through h
 9. Kubernetes ⏳
 
 ## Current Focus
-
-- Linux
 - Bash Scripting
 - Git & GitHub
-- OverTheWire Bandit
-- AWS Fundamentals
-- DevOps Concepts
+- Documenting my Linux labs and Bandit challenges
 
 ## Goals
 
