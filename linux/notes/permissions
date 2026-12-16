@@ -1,0 +1,76 @@
+# Linux Permissions and Ownership
+
+These are some of the commands I've learnt while
+practising file permissions.
+
+## Understanding Permissions
+
+Linux uses three main permissions:
+
+- r = read
+- w = write
+- x = execute
+
+Permissions apply to the file owner, group and others.
+
+## Commands I've Learnt
+
+### ls -l
+Shows file permissions, ownership and other details.
+
+Example:
+ls -l hello.sh
+
+### chmod
+Used to change permissions on a file or directory.
+
+Example:
+chmod +x hello.sh
+
+This adds execute permission, allowing the script
+to be run directly.
+
+### chown
+Used to change the owner or group of a file.
+
+Example:
+sudo chown root:root hello.sh
+
+This changes the owner and group to root.
+
+### chmod 644
+Sets the file permissions so that:
+
+- Owner can read and write
+- Group can only read
+- Others can only read
+
+Example:
+chmod 644 test.txt
+
+## Practical Exercise
+
+I created a simple Bash script called hello.sh,
+made it executable and ran it.
+
+Commands:
+
+echo -e '#!/bin/bash\necho "Hello DevOps"' > hello.sh
+chmod +x hello.sh
+./hello.sh
+
+## What I've Learnt
+
+- How to check permissions using ls -l.
+- How to make a script executable.
+- The difference between chmod and chown.
+- How to control who can read, write or execute files.
+- Why permissions are important for Linux security.
+
+## Challenges
+
+One thing I had to understand was the difference
+between changing file permissions and ownership.
+
+chmod controls what users can do with a file,
+while chown controls who owns it.
