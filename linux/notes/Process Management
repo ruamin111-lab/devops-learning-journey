@@ -1,0 +1,77 @@
+# Linux Process Management
+
+These are some of the commands I've learnt while practising process management in Linux.
+
+## Understanding Processes
+
+A process is a program or command that is currently running in Linux.
+
+Linux allows you to check running processes, monitor them and stop them when needed.
+
+## Commands I've Learnt
+
+### ps aux
+Shows all running processes and information such as their PID, CPU and memory usage.
+
+Example: `ps aux`
+
+### grep
+Used to search for a specific process.
+
+Example: `ps aux | grep nginx`
+
+This searches the running processes for nginx.
+
+### top
+Shows running processes in real time, including CPU and memory usage.
+
+Example: `top`
+
+### htop
+Similar to top but easier to read and navigate.
+
+Example: `htop`
+
+### Background Processes
+
+Adding `&` allows a command to run in the background.
+
+Example: `sleep 100 &`
+
+Other useful commands:
+
+- `jobs` = Shows background jobs in the current terminal.
+- `fg %1` = Brings job 1 to the foreground.
+- `bg %1` = Resumes a stopped job in the background.
+
+### kill
+Used to stop a process using its PID (Process ID).
+
+Example: `kill 1234`
+
+### killall
+Used to stop processes by their name.
+
+Example: `killall sleep`
+
+## Practical Exercise
+
+The exercise was to start a process in the background, find its PID and stop it.
+
+Commands:
+
+1. `sleep 100 &` - Starts a process in the background.
+2. `jobs -l` - Shows the background job and its PID.
+3. `kill PID` - Stops the process using its PID.
+4. `jobs` - Checks the job status.
+
+Replace `PID` with the actual process ID.
+
+## What I've Learnt
+
+- How to view running processes using `ps aux`.
+- How to monitor CPU and memory usage.
+- How to run commands in the background.
+- How to find a process using its PID.
+- How to stop processes using `kill` and `killall`.
+- The difference between foreground and background processes.
