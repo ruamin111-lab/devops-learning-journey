@@ -13,6 +13,16 @@ Linux uses three main permissions:
 
 Permissions apply to the file owner, group and others.
 
+Example: -rwxr-xr-x
+
+- First character (-) = Regular file
+- rwx = Owner can read, write and execute
+- r-x = Group can read and execute
+- r-x = Others can read and execute
+
+I learnt that Linux permissions control who can
+read, modify or execute a file.
+
 ## Commands I've Learnt
 
 ### ls -l
@@ -47,6 +57,27 @@ Sets the file permissions so that:
 
 Example:
 chmod 644 test.txt
+
+The challenge was to create a file where I could
+read and write, but other users could only read.
+
+I completed this using:
+
+touch test.txt
+chmod 644 test.txt
+ls -l test.txt
+
+The permissions should show:
+
+-rw-r--r--
+
+This means:
+- Owner = Read and write
+- Group = Read only
+- Others = Read only
+
+This helped me understand how chmod can be used
+to control access to files.
 
 ## Practical Exercise
 
