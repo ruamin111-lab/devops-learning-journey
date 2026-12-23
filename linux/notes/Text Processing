@@ -1,0 +1,98 @@
+# Linux Text Processing
+
+These are some of the commands I've learnt while practising text processing in Linux.
+
+## Understanding Text Processing
+
+Text processing allows you to search, filter and change text in files or command outputs.
+
+## Commands I've Learnt
+
+### grep
+Used to search for specific words or patterns in files.
+
+Examples:
+
+`grep "error" /var/log/syslog`
+
+Searches for the word "error" in the syslog file.
+
+`grep -r "TODO" ~/projects/`
+
+Searches for "TODO" inside files in the projects directory and its subdirectories.
+
+`grep -i "failed" /var/log/auth.log`
+
+Searches for "failed" without being case-sensitive.
+
+### awk
+Used to extract specific information from text.
+
+Example:
+
+`ps aux | awk '{print $1, $11}'`
+
+Shows the user and command from running processes.
+
+`awk -F: '{print $1, $6}' /etc/passwd`
+
+Shows usernames and home directories.
+
+### sed
+Used to find, replace or display specific lines of text.
+
+Examples:
+
+`sed 's/old/new/g' file.txt`
+
+Replaces every occurrence of "old" with "new" on each line in the output.
+
+`sed -n '10,20p' file.txt`
+
+Displays lines 10 to 20.
+
+### Piping (|)
+
+Piping allows you to pass the output of one command into another.
+
+Example:
+
+`grep -i "failed" /var/log/auth.log | wc -l`
+
+Counts the number of lines containing "failed", ignoring uppercase and lowercase differences.
+
+Another example:
+
+`cat /var/log/syslog | grep "error" | awk '{print $1, $2, $3}' | sort | uniq`
+
+This command:
+
+- Reads the syslog file.
+- Searches for lines containing "error".
+- Extracts the first three fields.
+- Sorts the results.
+- Removes duplicate lines next to each other.
+
+## Practical Challenge
+
+The challenge was to find users who have `/bin/bash` set as their shell in `/etc/passwd`.
+
+Command:
+
+`awk -F: '$7 == "/bin/bash" {print $1}' /etc/passwd`
+
+This command:
+
+- `-F:` separates the fields using a colon.
+- `$7` checks the seventh field, which contains the user's login shell.
+- `"/bin/bash"` checks for an exact match.
+- `print $1` displays the username.
+
+## What I've Learnt
+
+- How to search for text using `grep`.
+- How to extract information using `awk`.
+- How to replace or display text using `sed`.
+- How to combine commands using pipes.
+- How to sort results and remove duplicates.
+- How to use text processing commands to find information in Linux system files.
