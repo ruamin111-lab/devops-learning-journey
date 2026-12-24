@@ -6,11 +6,11 @@ The password for the next level is stored in a file called - located in the home
 
 ## What I did:
 
-`` bash
+``` bash
 bandit1@bandit:~$ cat ~/-
 PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
 bandit1@bandit:~$
-``
+```
 
 ## Explanation
 
