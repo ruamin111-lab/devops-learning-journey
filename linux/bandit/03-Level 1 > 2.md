@@ -17,7 +17,7 @@ bandit1@bandit:~$
 - cat displays the contents of a file.
 - ~ represents the home directory.
 - / separates the directory from the filename.
-- - is the actual filename.
+- \- is the actual filename.
 Using cat - on its own would make cat read from standard input instead of opening the file.
 By using cat ~/-, I specified the file's path so Linux could read it correctly.
 
