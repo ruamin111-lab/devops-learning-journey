@@ -24,6 +24,11 @@ bandit4@bandit:~/inhere$
 - **`~`** represents the home directory.
 - **`/inhere/`** is the directory containing the file.
 - **`-file07`** is the filename.
+- **`find . -type f -size 1033c searches for regular files that are exactly 1033 bytes.
+- **`! -executable filters out files that have executable permissions for the current user.
+- **`-exec file {} \; runs the file command on each file found to identify its type.
+- **`grep text filters the output to show lines containing the word text, helping identify human-readable files.
+
 
 Using the full path allowed me to read the file even though its name starts with a hyphen (`-`).
 
