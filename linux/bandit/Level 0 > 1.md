@@ -1,9 +1,9 @@
 # Level 0 > 1
----
+
 ## Goal 
 Find the password for the next level inside a file called readme in the home directory.
 
--
+
 ## What I did
 ```bash
 
@@ -18,7 +18,7 @@ contribute to the OverTheWire community so we can keep these games free!
 
 The password you are looking for is: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
 ```
--
+
 ## What I learnt
 
 - ls lists files and directories.
