@@ -24,11 +24,6 @@ cat data.txt | sort | uniq -c
 sort data.txt | uniq -u 
 ```
 
-``` bash 
-Password: [EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl] 
-```
-
-
 ## Explanation
 
 - **`sort data.txt`** sorts the lines in the file alphabetically.
