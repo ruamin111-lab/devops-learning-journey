@@ -1,8 +1,9 @@
 # Level 0 > 1
 -
+
 ## Goal 
--
 Find the password for the next level inside a file called readme in the home directory.
+
 -
 ## What I did
 ```bash
