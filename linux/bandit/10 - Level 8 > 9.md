@@ -20,8 +20,11 @@ cat data.txt | sort | uniq -c
 
 **Final command:**
 
-``` bash sort data.txt | uniq -u
+``` bash 
+sort data.txt | uniq -u 
+```
 
+``` bash 
 Password: [EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl] 
 ```
 
