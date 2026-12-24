@@ -12,7 +12,10 @@ This returned the line containing the password for the next level.
 
 ## Commands Used
 
-`cat data.txt | grep millionth`
+``` bash 
+cat data.txt | grep millionth
+millionth	VR1ljMayciFxbnUokuQmJFw6QC9VKtub
+```
 
 ## Explanation
 
