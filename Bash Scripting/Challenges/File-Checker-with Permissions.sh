@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Create a script that checks if a file exists and displays its permissions.
+# Create a script that checks if a file exists and displays it's permissions.
 # Requirements:
 # - Prompt user for a filename
 # - Check if the file exists
