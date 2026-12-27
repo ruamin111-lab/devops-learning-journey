@@ -59,7 +59,7 @@ Created a Bash script that:
 - Displays the contents of the file.
 
 
-###Challenge 3: File Checker
+### Challenge 3: File Checker
 Created a Bash script that:
 - Asks the user to enter a filename.
 - Checks whether the file exists.
