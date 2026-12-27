@@ -66,6 +66,19 @@ Created a Bash script that:
 - Checks whether the file is readable, writable and executable.
 - Displays the results in the terminal.
 
+### Challenge 4: Backup Script for a Text File
+Created a Bash script that:
+- Takes a text file and creates a backup copy.
+- Checks whether the original file exists.
+- Uses Bash commands to copy the file.
+- Saves the backup so the original file is preserved.
+
+What I Learned:
+- How to use Bash to back up files.
+- Using cp to copy files.
+- Why checking whether a file exists is important before running a backup.
+- How Bash can help automate simple backup tasks.
+
 
 ## Key Things I've Learned
 
