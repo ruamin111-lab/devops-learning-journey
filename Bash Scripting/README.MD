@@ -40,6 +40,33 @@ Some examples include:
 
 These exercises have helped me understand how Bash works rather than just watching tutorials.
 
+
+## CoderCo Bash Scripting Challenges
+
+As part of the CoderCo DevOps Career Accelerator, I've been working through four Bash scripting challenges to put what I've learned into practice.
+
+### Challenge 1: Basic Arithmetic Calculator
+Created a Bash script that:
+- Takes two numbers from the user.
+- Performs addition, subtraction, multiplication and division.
+- Displays the results in the terminal.
+
+
+### Challenge 2: File Operations
+Created a Bash script that:
+- Creates a directory and a file inside it.
+- Writes the current date and time into the file.
+- Displays the contents of the file.
+
+
+###Challenge 3: File Checker
+Created a Bash script that:
+- Asks the user to enter a filename.
+- Checks whether the file exists.
+- Checks whether the file is readable, writable and executable.
+- Displays the results in the terminal.
+
+
 ## Key Things I've Learned
 
 Why Bash?
