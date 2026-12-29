@@ -12,6 +12,10 @@ touch warrior.txt mage.txt archer.txt
 ls
 ``` 
 
+### Output
+
+archer.txt  mage.txt  warrior.txt
+
 ## Method 2: Bash Scripting
 
 ```bash
